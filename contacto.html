@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACTO</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="shortcut icon" href="imagen/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                TEC
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">
+                            Nosotros
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">
+                            Tienda
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">
+                            Contacto
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Más
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a class="dropdown-item" href="blog.html">
+                                Blog
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="noticias.html">
+                                Noticias
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <main class="container my-5 pt-5">
+        <div class="row g-5">
+            <section class="col-lg-7">
+                <h2 class="fw-light mb-4">Formulario de Contacto</h2>
+                <div class="alert alert-info alert-dismissible fade show" role="alert">
+                    <strong>¡Atención!</strong> Usa este formulario para consultas no urgentes.
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+                <form id="contactForm">
+                    <div class="mb-3">
+                        <input type="text" class="form-control py-2" placeholder="Nombre Completo" required>
+                    </div>
+                    <div class="mb-3">
+                        <input type="email" class="form-control py-2" placeholder="Correo Electrónico" required>
+                    </div>
+                    <div class="mb-3">
+                        <select class="form-select py-2" required>
+                            <option value="" disabled selected>Motivo de la consulta / Selecciona un motivo</option>
+                            <option value="1">Soporte Técnico</option>
+                            <option value="2">Ventas e Información</option>
+                            <option value="3">Reclamaciones</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label text-muted small mb-1">Adjuntar documentos (opcional)</label>
+                        <input class="form-control" type="file" id="formFile">
+                    </div>
+                    <div class="mb-4">
+                        <label for="rangeScore" class="form-label text-muted small mb-1">Califica tu experiencia de navegación (1-5)</label>
+                        <input type="range" class="form-range" min="1" max="5" step="1" id="rangeScore">
+                    </div>
+                    <div class="form-check mb-4">
+                        <input class="form-check-input" type="checkbox" id="checkPrivacy" required>
+                        <label class="form-check-label text-muted" for="checkPrivacy">
+                            Confirmo que he leído la política de privacidad.
+                        </label>
+                    </div>
+                    <button type="button" class="btn btn-primary w-100 py-2 fw-semibold" data-bs-toggle="modal" data-bs-target="#successModal">
+                        <i class="bi bi-send-fill me-2"></i> Enviar Mensaje
+                    </button>
+                </form>
+            </section>
+            <aside class="col-lg-5">
+                <div class="mb-5">
+                    <h2 class="fw-light mb-1">Horarios de Atención</h2>
+                    <p class="text-muted small mb-3">Detalle de disponibilidad de nuestro equipo de soporte.</p>
+                    
+                    <span class="text-muted small d-block mb-2">Tabla de Horarios (Zona Horaria GMT-5)</span>
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-striped align-middle">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th scope="col" class="text-center">#</th>
+                                    <th scope="col">Día</th>
+                                    <th scope="col">Horario</th>
+                                    <th scope="col" class="text-center">Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row" class="text-center">1</th>
+                                    <td>Lunes - Viernes</td>
+                                    <td>10:00 am - 22:00 pm</td>
+                                    <td class="text-center"><span class="text-success fw-bold">Abierto</span></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row" class="text-center">2</th>
+                                    <td>Sábado</td>
+                                    <td>9:00 am - 13:00 pm</td>
+                                    <td class="text-center"><span class="text-warning fw-bold">Medio día</span></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row" class="text-center">3</th>
+                                    <td>Domingo</td>
+                                    <td>Cerrado</td>
+                                    <td class="text-center"><span class="text-danger fw-bold">Cerrado</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="fw-normal mb-3"><i class="bi bi-geo-alt-fill text-danger me-1"></i> Ubicación</h3>
+                    <div class="ratio ratio-16x9 rounded shadow-sm border overflow-hidden">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31211.7854178101!2d-77.01158662724968!3d-12.079725118589634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c92a797e415d%3A0x9270318a9f22e9e0!2sTec%20Store%20-%20San%20Isidro!5e0!3m2!1ses!2spe!4v1784254151600!5m2!1ses!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="successModalLabel">¡Éxito!</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body py-4">
+                    <div class="d-flex align-items-start gap-3">
+                        <span class="bg-success text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 32px; height: 32px; flex-shrink: 0;">
+                            <i class="bi bi-check-lg fs-5"></i>
+                        </span>
+                        <div>
+                            <p class="mb-0 text-dark">Tu mensaje ha sido recibido. Te responderemos a la brevedad.</p>
+                            <small class="text-muted d-block mt-1">[Esto es solo una simulación]</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer border-0 pt-0">
+                    <button type="button" class="btn btn-primary px-4" data-bs-dismiss="modal">Aceptar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white mt-5">
+        <div class="container py-4">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>TEC</h5>
+                    <p>
+                        Somos una empresa dedicada a brindar
+                        productos y servicios de tecnologia de la mas alta calidad,
+                        utilizando los mejores proveedores y ofertas para los compradores.
+                    </p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Enlaces</h5>
+                    <ul class="list-unstyled">
+                        <li>
+                            <a href="index.html"
+                            class="text-white text-decoration-none">
+                            Inicio
+                            </a>
+                        </li>
+                        <li>
+                            <a href="nosotros.html"
+                            class="text-white text-decoration-none">
+                            Nosotros
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tienda.html"
+                            class="text-white text-decoration-none">
+                            Tienda
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contacto.html"
+                            class="text-white text-decoration-none">
+                            Contacto
+                            </a>
+                        </li>
+                    </ul>
+                    <h5>TUTOR</h5>
+                    <p>EDGAR DAVID RODRIGUEZ</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Síguenos</h5>
+                    <a href="https://www.facebook.com/" class="text-white me-3">
+                        <i class="bi bi-facebook fs-4"></i>
+                    </a>
+                    <a href="https://www.instagram.com/" class="text-white me-3">
+                        <i class="bi bi-instagram fs-4"></i>
+                    </a>
+                    <a href="https://x.com/?lang=es" class="text-white me-3">
+                        <i class="bi bi-twitter-x fs-4"></i>
+                    </a>
+                    <a href="https://www.youtube.com/" class="text-white">
+                        <i class="bi bi-youtube fs-4"></i>
+                    </a>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                © 2026 Mi Empresa | Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

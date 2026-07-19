@@ -1,0 +1,85 @@
+.card{
+    border:1px solid #e9ecef;
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+.card-img-container {
+    position: relative;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: #f8f9fa;
+}
+.card-img-container img {
+    width: 100%;       /* Obliga a la imagen a ocupar todo el ancho */
+    height: 100%;      /* Obliga a la imagen a ocupar todo el alto */
+    object-fit: cover; /* Hace que la imagen rellene el espacio recortando lo necesario sin deformarse */
+    border-radius: 15px;
+}
+.badge-discount{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #dc3545;
+    color: white;
+    font-size: 0.8rem;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+.navbar-brand, .nav-link{
+    color: #ffffff !important;
+}
+.nav-link.active-custom{
+    font-weight: bold;
+    border-bottom: 2px solid white;
+}
+.nav-tabs{
+    border-bottom: 1px solid #dee2e6;
+}
+.nav-tabs .nav-link {
+    color: #0d6efd !important; /* Texto azul por defecto */
+    font-size: 1.2rem;
+    border: 1px solid transparent;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    background: none;
+    padding: 8px 20px;
+    transition: none;
+    font-family: Arial, sans-serif;
+}
+.nav-tabs .nav-link.active{
+    color: #212529 !important; /* Texto negro */
+    background-color: #ffffff !important;
+    border-color: #dee2e6 #dee2e6 #ffffff !important; /* Borde superior, izquierdo y derecho */
+}
+.nav-tabs .nav-link:hover{
+    border-color: transparent;
+}
+.nav-tabs .nav-link.active:hover{
+    border-color: #dee2e6 #dee2e6 #ffffff !important;
+}
+.badge-novedad{
+    background-color: #ffc107; /* Amarillo/naranja */
+    color: #000000;
+    font-weight: bold;
+    font-size: 0.8rem;
+    border-radius: 8px;
+    padding: 4px 10px;
+    margin-left: 8px;
+    display: inline-block;
+}
+footer a{
+    transition:0.3s;
+    text-decoration: none;
+}
+footer a:hover{
+    color:#0d6efd;
+}
+footer i{
+    font-size:30px;
+}
